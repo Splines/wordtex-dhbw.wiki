@@ -27,5 +27,5 @@ Die Sprache kannst du ganz leicht umstellen. Gehe dazu auf `Datei -> Optionen ->
 # Microsoft Print to PDF
 Die installierten Schriftarten sind allesamt OpenType-Fonts, die Word über `Datei -> Exportieren` [leider nicht in das PDF einbettet](https://answers.microsoft.com/en-us/msoffice/forum/all/word-export-as-pdf-keep-opentype-fonts-otf/fdbf2b87-4f52-4e2d-bbdd-2645c2e8c938), sondern rastert. Speichere dein Dokument deshalb nur mithilfe des Druckers "Microsoft Print to PDF" ab, den du über `Datei -> Drucken` auswählen kannst.
 
-Standardmäßig ist der Drucker unter Windows aktiviert. Falls nicht, kannst du ihn in den optionalen Features aktivieren. Drücke `Windows + R` (Run-Menü öffnen) und öffne `%windir%\System32\OptionalFeatures.exe`. Stelle hier sicher, dass `Microsoft-Druckausgabe in PDF` aktiviert ist.
+Standardmäßig ist der Drucker unter Windows aktiviert. Falls nicht, kannst du ihn in den optionalen Features aktivieren. Drücke `Windows + R` (Run-Menü) und öffne `%windir%\System32\OptionalFeatures.exe`. Stelle hier sicher, dass `Microsoft-Druckausgabe in PDF` aktiviert ist.
 
