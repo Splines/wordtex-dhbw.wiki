@@ -24,6 +24,14 @@ Benutze für Aufzählungen einfach den Shortcut `Ctrl + Shift + L` oder verwende
 Du kannst dir eigene Labels definieren, z.B. "Abb.". Das musst du nur einmal machen, später kannst du dieses Label immer wieder verwenden.
 ![Word Bildunterschrift](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/image-caption.gif)
 
+
+# Verzeichnisse
 ## Inhaltsverzeichnis
 Wenn du mit deiner Praxisarbeit fertig bist, mache im Inhaltsverzeichnis einen Rechtsklick und wähle "Update Fields" aus:
 ![Word Inhaltsverzeichnis aktualisieren](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/update-toc.gif)
+
+## Literaturverzeichnis
+Ein Literaturverzeichnis kannst du dir ganz einfach mit Citavi generieren lassen. Studierende an der DHBW in Karlsruhe erhalten kostenlos [eine Lizenz](https://www.karlsruhe.dhbw.de/it-service/software-angebote.html) der Software.
+
+- [Installiere dir das Citavi Word-Add-In](https://www1.citavi.com/sub/manual6/de/index.html?wai_word_add-in_installing_uninstalling.html)
+- [Erstelle ein Literaturverzeichnis](https://www1.citavi.com/sub/manual6/de/index.html?wai_word_add-in_installing_uninstalling.html)
