@@ -16,7 +16,7 @@ _Voraussetzung: Microsoft Word installiert (sollte ab Word 2010 gut funktioniere
 
 6. ⚠ Lese dir unbedingt den [Guide zur Verwendung des Templates](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/verwendung) durch.
 
-# Office-Sprache
+# Sprache in Office
 Lege die Sprache in Word auf Englisch fest. Zum einen findest du so schneller Shortcuts im Internet. Zum anderen verwendet die Vorlage englische Ausdrücke für die Formatvorlagen, die in der deutschen Version zu Fehlern führen würden. Ganz nebenbei kann man so auch sein Englisch auffrischen.
 
 Die Sprache kannst du ganz leicht umstellen. Gehe dazu auf `Datei -> Optionen -> Sprache` und wähle Englisch als bevorzugte Sprache aus. Starte anschließend Office neu.
