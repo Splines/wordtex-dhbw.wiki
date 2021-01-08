@@ -1,0 +1,1 @@
+Hier findest du bald fortgechrittenere Hinweise dazu, wie du das bestehende Template noch fein-granularer auf deine eigenen Bedürfnisse anpassen kannst.
