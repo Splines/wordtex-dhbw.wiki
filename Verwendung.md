@@ -24,6 +24,10 @@ Benutze für Aufzählungen einfach den Shortcut `Ctrl + Shift + L` oder verwende
 Du kannst dir eigene Labels definieren, z.B. "Abb.". Das musst du nur einmal machen, später kannst du dieses Label immer wieder verwenden.
 ![Word Bildunterschrift](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/image-caption.gif)
 
+## Abkürzungen
+Leider ist diese Lösung noch nicht ganz zufrieden stellend, da sie noch zu viel manuellen Aufwands bedarf:
+![Word Abkürzungen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/abbreviations.gif)
+
 
 # 📝 Verzeichnisse
 ## Inhaltsverzeichnis
