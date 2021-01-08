@@ -1,4 +1,5 @@
 - [Home](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki)
 - [Installation](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/installation)
 - [Verwendung](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/verwendung)
+- [Verwendung (fortgeschritten)](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung-(fortgeschritten))
 - [Limitierungen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/limitierungen)
