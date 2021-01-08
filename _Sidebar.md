@@ -1,10 +1,4 @@
-[Home](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki)
-
-## Installation
+- [Home](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki)
 - [Installation](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/installation)
-
-## Verwendung
-- [Shortcuts](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/shortcuts)
-
-## Limitierungen
+- [Verwendung](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/verwendung)
 - [Limitierungen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/limitierungen)
