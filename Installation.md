@@ -14,7 +14,7 @@ _Voraussetzung: Microsoft Word installiert (sollte ab Word 2010 gut funktioniere
 
 5. Stelle sicher, dass das Dokument so wie im [Referenz-PDF](TODO) aussieht. Prüfe insbesondere, ob Word korrekt die Schriftarten erkannt hat.
 
-6. ⚠ Lese dir unbedingt den [Guide zur Verwendung des Templtaes](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/verwendung) durch.
+6. ⚠ Lese dir unbedingt den [Guide zur Verwendung des Templates](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/verwendung) durch.
 
 # Microsoft Print to PDF
 Die installierten Schriftarten sind allesamt OpenType-Fonts, die Word über `Datei -> Exportieren` [leider nicht in das PDF einbettet](https://answers.microsoft.com/en-us/msoffice/forum/all/word-export-as-pdf-keep-opentype-fonts-otf/fdbf2b87-4f52-4e2d-bbdd-2645c2e8c938), sondern rastert. Speichere dein Dokument deshalb nur mithilfe des Druckers "Microsoft Print to PDF" ab, den du über `Datei -> Drucken` auswählen kannst.
