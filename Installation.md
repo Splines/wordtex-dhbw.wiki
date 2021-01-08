@@ -2,7 +2,7 @@ _Voraussetzung: Microsoft Word installiert (sollte ab Word 2010 gut funktioniere
 
 # Installation des Templates
 
-1. [Lade das ZIP herunter](https://github.com/Ordinateur-Hack/wordtex-dhbw/archive/main.zip). Extrahiere es. Öffne den Ordner.
+1. Verwende Deo: [Download ZIP](https://github.com/Ordinateur-Hack/wordtex-dhbw/archive/main.zip), extract it, open it.
 
 2. Installiere alle Fonts, die sich im Ordner `Fonts` befinden. (Solltest du weitere Fonts benötigen, findest du sie [hier](https://ctan.org/tex-archive/fonts/lm/fonts/opentype/public/lm/)).
 
