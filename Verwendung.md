@@ -18,7 +18,7 @@ Absatzmarken wirst du sehr häufig benötigen, um die Struktur deines Dokuments 
 
 ## Fett  und Kursiv
 |:warning: | Verwende niemals Bold oder Italic direkt aus dem Word-Menü heraus. Dafür gibt es die Formatvorlagen namens `Strong` sowie `Emphasis`.
-|----------|-------------------------------|
+|----------|:-------------------------------|
 
 Mit den oben genannten Shortcuts ist es sehr einfach, Text zu schreiben und zu formatieren. Und das super schnell, ohne Verwendung der Maus:
 ![Word Formatvorlagen schnell anwenden](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/apply-styles-with-shortcuts.gif)
