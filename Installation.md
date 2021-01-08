@@ -12,7 +12,7 @@ _Voraussetzung: Microsoft Word installiert (sollte ab Word 2010 gut funktioniere
 
 4. Öffne die Vorlage (entweder direkt in Word oder per Doppelklick auf die .dotx-Datei).
 
-5. Stelle sicher, dass das Dokument so wie im [Referenz-PDF](TODO) aussieht. Prüfe insbesondere, ob Word korrekt die Schriftarten erkannt hat.
+5. Stelle sicher, dass das Dokument so wie im [Referenz-PDF](https://github.com/Ordinateur-Hack/wordtex-dhbw/blob/main/WordTeX-Reference.pdf) aussieht. Prüfe insbesondere, ob Word korrekt die Schriftarten erkannt hat.
 
 6. ⚠ Lese dir unbedingt den [Guide zur Verwendung des Templates](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/verwendung) durch.
 
