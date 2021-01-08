@@ -1,8 +1,18 @@
-Schön, dass du WordTeX installiert hast und nun verwenden willst. Es ist wichtig, dass du ein paar Dinge beachtest, wenn du deine Dokumente mit der Vorlage bearbeitest, um ein einheitliches und professionelles Aussehen zu erreichen. Los geht's.
+Schön, dass du WordTeX installiert hast und nun verwenden willst. Es ist wichtig, dass du ein paar Dinge beachtest, wenn du deine Dokumente mit der Vorlage bearbeitest, um ein einheitliches und professionelles Aussehen zu erreichen. Für alle Shortcuts wird vorausgesetzt, dass du die Sprache in Word auf Englisch umgestellt hast (siehe [Installations-Guide](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Installation#sprache-in-office)). Los geht's.
 
 # Formatvorlagen
 ![Word Formatvorlagen Ribbon](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/Word-Formatvorlagen.jpg)
 
 Formatvorlagen garantieren, dass beispielsweise deine Überschriften im gesamten Dokument exakt identisch aussehen. Dies betrifft alles zur Schrift (Schriftfarbe, Schriftart, Schriftgröße), zur Ausrichtung der Schrift, zum Abstand um die Überschrift herum und noch vieles mehr. Die Formatvorlagen im Template sind bereits ready-to-go und imitieren ein bestehendes LaTeX-Template, das an der DHBW schon von zahlreichen Studierenden erfolgreich verwendet wurde.
+
+Folgender Shortcut sollte dich durch die ganze Arbeit begleiten: `Ctrl + Shift + S`. Damit öffnet sich ein kleines Fenster, mit dem du erstaunlich schnell und vor allem ohne Maus Formatvorlagen anwenden kannst. Im Feld `Style Names` kannst du nach Formaten suchen und diese per `Enter` direkt anwenden. Möchtest du auf die Standard-Formatvorlage zurückkehren, kannst du `Ctrl + Shift + Z` verwenden.
+
+![Word Formatvorlagen Ribbon](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/apply-styles.jpg)
+
+|:warning: | Verwende niemals Bold oder Italic direkt aus dem Word-Menü heraus. Dafür gibt es die Formatvorlagen namens "Strong" sowie "Emphasis".
+|----------|-------------------------------|
+
+Mit den oben genannten Shortcuts ist es sehr einfach, Text zu schreiben und zu formatieren. Und das super schnell, ohne Verwendung der Maus:
+![Word Formatvorlagen Ribbon](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/apply-styles-with-shortcuts.gif)
 
 
