@@ -2,7 +2,7 @@ Schön, dass du WordTeX installiert hast und nun verwenden willst. Es ist wichti
 
 - [Formatvorlagen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#-formatvorlagen)
     - [Absatzmarken](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#absatzmarken)
-    - [Fett und kursiv](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#fett--und-kursiv)
+    - [Fett und kursiv](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#fett-und-kursiv)
     - [Aufzählungen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#aufz%C3%A4hlungen)
 - [Verzeichnisse](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#-verzeichnisse)
     - [Bildunterschriften](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#bildunterschriften)
