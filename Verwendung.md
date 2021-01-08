@@ -1,5 +1,16 @@
 Schön, dass du WordTeX installiert hast und nun verwenden willst. Es ist wichtig, dass du ein paar Dinge beachtest, wenn du deine Dokumente mit der Vorlage bearbeitest, um ein einheitliches und professionelles Aussehen zu erreichen. Für alle Shortcuts wird vorausgesetzt, dass du die Sprache in Word auf Englisch umgestellt hast (siehe [Installations-Guide](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Installation#sprache-in-office)). Los geht's.
 
+- [Formatvorlagen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#-formatvorlagen)
+    - [Absatzmarken](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#absatzmarken)
+    - [Fett und kursiv](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#fett--und-kursiv)
+    - [Aufzählungen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#aufz%C3%A4hlungen)
+- [Verzeichnisse](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#-verzeichnisse)
+    - [Bildunterschriften](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#bildunterschriften)
+    - [Abkürzungen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#abk%C3%BCrzungen)
+    - [Inhaltsverzeichnis](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#inhaltsverzeichnis)
+    - [Literaturverzeichnis](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#literaturverzeichnis)
+- [Druck/PDF](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#-druckpdf)
+
 ---
 
 # ✒ Formatvorlagen
@@ -16,7 +27,7 @@ Absatzmarken wirst du sehr häufig benötigen, um die Struktur deines Dokuments 
 
 ![Absatzmarken](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/paragraph-marks.jpg)
 
-## Fett  und Kursiv
+## Fett und kursiv
 |:warning: | Verwende niemals Bold oder Italic direkt aus dem Word-Menü heraus. Dafür gibt es die Formatvorlagen namens `Strong` sowie `Emphasis`.
 |----------|:-------------------------------|
 
