@@ -1,5 +1,6 @@
 Schön, dass du WordTeX installiert hast und nun verwenden willst. Es ist wichtig, dass du ein paar Dinge beachtest, wenn du deine Dokumente mit der Vorlage bearbeitest, um ein einheitliches und professionelles Aussehen zu erreichen. Für alle Shortcuts wird vorausgesetzt, dass du die Sprache in Word auf Englisch umgestellt hast (siehe [Installations-Guide](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Installation#sprache-in-office)). Los geht's.
 
+
 # Formatvorlagen
 ![Word Formatvorlagen Ribbon](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/Word-Formatvorlagen.jpg)
 
@@ -9,10 +10,20 @@ Folgender Shortcut sollte dich durch die ganze Arbeit begleiten: `Ctrl + Shift +
 
 ![Word Formatvorlagen Ribbon](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/apply-styles.jpg)
 
-|:warning: | Verwende niemals Bold oder Italic direkt aus dem Word-Menü heraus. Dafür gibt es die Formatvorlagen namens "Strong" sowie "Emphasis".
+## Standardformatierungen
+|:warning: | Verwende niemals Bold oder Italic direkt aus dem Word-Menü heraus. Dafür gibt es die Formatvorlagen namens `Strong` sowie `Emphasis`.
 |----------|-------------------------------|
 
 Mit den oben genannten Shortcuts ist es sehr einfach, Text zu schreiben und zu formatieren. Und das super schnell, ohne Verwendung der Maus:
-![Word Formatvorlagen Ribbon](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/apply-styles-with-shortcuts.gif)
+![Word Formatvorlagen schnell anwenden](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/apply-styles-with-shortcuts.gif)
 
+## Aufzählungen
+Benutze für Aufzählungen einfach den Shortcut `Ctrl + Shift + L` oder verwende die Formatvorlage `Itemize`.
 
+## Bildunterschrift
+Du kannst dir eigene Labels definieren, z.B. "Abb.". Das musst du nur einmal machen, später kannst du dieses Label immer wieder verwenden.
+![Word Bildunterschrift](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/image-caption.gif)
+
+## Inhaltsverzeichnis
+Wenn du mit deiner Praxisarbeit fertig bist, mache im Inhaltsverzeichnis einen Rechtsklick und wähle "Update Fields" aus:
+![Word Inhaltsverzeichnis aktualisieren](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/update-toc.gif)
