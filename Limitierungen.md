@@ -3,7 +3,7 @@ Die Nummerierung mit römischen Seitenzahlen vom ersten Teil kann nicht automati
 ![Word Literaturverzeichnis](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/bibliography-page-number.gif)
 
 ## Abkürzungen
-Für Abkürzungen - vor allem für im PDF klickbare Abkürzungen - noch keine wirklich zufriedenstellende Lösung. Eine Möglichkeit ist im Abschnitt [Verwendung](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung) beschrieben.
+Für Abkürzungen - vor allem für im PDF klickbare Abkürzungen - gibt es noch keine wirklich zufriedenstellende Lösung. Eine Möglichkeit ist [hier](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#abk%C3%BCrzungen) beschrieben.
 
 ## Tabellen
 Zurzeit kann ich noch nicht beurteilen, ob es schwierig sein wird, Tabellen bzgl. ihres Stils dem LaTeX-Template nachzuempfinden.
