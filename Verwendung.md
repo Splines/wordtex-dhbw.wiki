@@ -47,6 +47,7 @@ Ein Literaturverzeichnis kannst du dir ganz einfach mit Citavi generieren lassen
 - [Installiere dir das Citavi Word-Add-In](https://www1.citavi.com/sub/manual6/de/index.html?wai_word_add-in_installing_uninstalling.html)
 - [Erstelle ein Literaturverzeichnis](https://www1.citavi.com/sub/manual6/de/index.html?wai_word_add-in_installing_uninstalling.html)
 
+---
 
 # 🖨 Druck/PDF
 Die installierten Schriftarten sind allesamt OpenType-Fonts, die Word über `Datei -> Exportieren` [leider nicht in das PDF einbettet](https://answers.microsoft.com/en-us/msoffice/forum/all/word-export-as-pdf-keep-opentype-fonts-otf/fdbf2b87-4f52-4e2d-bbdd-2645c2e8c938), sondern rastert. Speichere dein Dokument deshalb nur mithilfe des Druckers "Microsoft Print to PDF" ab, den du über `Datei -> Drucken` auswählen kannst.
@@ -54,3 +55,4 @@ Die installierten Schriftarten sind allesamt OpenType-Fonts, die Word über `Dat
 Standardmäßig ist der Drucker unter Windows aktiviert. Falls nicht, kannst du ihn in den optionalen Features aktivieren. Drücke `Windows + R` (Run-Menü) und öffne `%windir%\System32\OptionalFeatures.exe`. Stelle hier sicher, dass `Microsoft-Druckausgabe in PDF` aktiviert ist.
 
 Stelle sicher, dass sowohl in den Druckeinstellungen, als auch im "Microsoft Print to PDF"-Drucker selbst als Papierformat "A4" und nicht "Letter" eingestellt ist. Um auf Nummer sicher zu gehen: Öffne dein PDF im Adobe Acrobat Reader, gehe auf `File -> Properties` (Shortcut: `Ctrl + D`) und prüfe, ob das Dokument auch wirklich die Größe `8.27 x 11.69 in` bzw. `21 x 29,7 cm` hat.
+![Microsoft Print to PDF Paper Size](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/print-to-pdf-size.jpg)
