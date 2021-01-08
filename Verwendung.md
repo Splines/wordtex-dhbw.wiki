@@ -1,7 +1,7 @@
 Schön, dass du WordTeX installiert hast und nun verwenden willst. Es ist wichtig, dass du ein paar Dinge beachtest, wenn du deine Dokumente mit der Vorlage bearbeitest, um ein einheitliches und professionelles Aussehen zu erreichen. Für alle Shortcuts wird vorausgesetzt, dass du die Sprache in Word auf Englisch umgestellt hast (siehe [Installations-Guide](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Installation#sprache-in-office)). Los geht's.
 
 
-# Formatvorlagen
+# ✒ Formatvorlagen
 ![Word Formatvorlagen Ribbon](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/Word-Formatvorlagen.jpg)
 
 Formatvorlagen garantieren, dass beispielsweise deine Überschriften im gesamten Dokument exakt identisch aussehen. Dies betrifft alles zur Schrift (Schriftfarbe, Schriftart, Schriftgröße), zur Ausrichtung der Schrift, zum Abstand um die Überschrift herum und noch vieles mehr. Die Formatvorlagen im Template sind bereits ready-to-go und imitieren ein bestehendes LaTeX-Template, das an der DHBW schon von zahlreichen Studierenden erfolgreich verwendet wurde.
@@ -25,7 +25,7 @@ Du kannst dir eigene Labels definieren, z.B. "Abb.". Das musst du nur einmal mac
 ![Word Bildunterschrift](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/image-caption.gif)
 
 
-# Verzeichnisse
+# 📝 Verzeichnisse
 ## Inhaltsverzeichnis
 Wenn du mit deiner Praxisarbeit fertig bist, mache im Inhaltsverzeichnis einen Rechtsklick und wähle "Update Fields" aus:
 ![Word Inhaltsverzeichnis aktualisieren](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/update-toc.gif)
@@ -37,7 +37,7 @@ Ein Literaturverzeichnis kannst du dir ganz einfach mit Citavi generieren lassen
 - [Erstelle ein Literaturverzeichnis](https://www1.citavi.com/sub/manual6/de/index.html?wai_word_add-in_installing_uninstalling.html)
 
 
-# Druck/PDF
+# 🖨 Druck/PDF
 Die installierten Schriftarten sind allesamt OpenType-Fonts, die Word über `Datei -> Exportieren` [leider nicht in das PDF einbettet](https://answers.microsoft.com/en-us/msoffice/forum/all/word-export-as-pdf-keep-opentype-fonts-otf/fdbf2b87-4f52-4e2d-bbdd-2645c2e8c938), sondern rastert. Speichere dein Dokument deshalb nur mithilfe des Druckers "Microsoft Print to PDF" ab, den du über `Datei -> Drucken` auswählen kannst.
 
 Standardmäßig ist der Drucker unter Windows aktiviert. Falls nicht, kannst du ihn in den optionalen Features aktivieren. Drücke `Windows + R` (Run-Menü) und öffne `%windir%\System32\OptionalFeatures.exe`. Stelle hier sicher, dass `Microsoft-Druckausgabe in PDF` aktiviert ist.
