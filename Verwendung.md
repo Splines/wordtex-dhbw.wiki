@@ -62,7 +62,7 @@ Ein Literaturverzeichnis kannst du dir ganz einfach mit Citavi generieren lassen
 ---
 
 # 🔢 Formeln
-Word besitzt einen Formeleditor, mit dem man live und sehr schnell Formeln mithilfe der gewohnten LaTeX-Syntax bearbeiten kann. Shortcut: `Alt + =` (auf deutschen Tastaturen: `Alt + Shift + 0`). Um Elemente zu gruppieren, werden statt geschweiften Klammern runde Klammern verwendet.
+Word besitzt einen Formeleditor, mit dem man live und sehr schnell Formeln mithilfe der gewohnten LaTeX-Syntax bearbeiten kann. Shortcut: `Alt + =` (auf deutschen Tastaturen: `Alt + Shift + 0`). Um Elemente zu gruppieren, werden statt den geschweiften Klammern runde Klammern verwendet, z.B. bei `s_(t+1)`. Nach Eingabe eines Teils der Formel sollte man die Leertaste drücken, um die Formatierungen zu updaten, z.B. tiefgestellte Elemente auch wirklich tiefgestellt anzuzeigen.
 ![Word Formeln](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/equations.gif)
 
 Formeln können unter dem `=` ausgerichtet werden, in dem man die gewünschten Zeilen markiert und `Align at =` auwählt.
