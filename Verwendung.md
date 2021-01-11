@@ -9,6 +9,7 @@ Schön, dass du WordTeX installiert hast und nun verwenden willst. Es ist wichti
     - [Abkürzungen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#abk%C3%BCrzungen)
     - [Inhaltsverzeichnis](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#inhaltsverzeichnis)
     - [Literaturverzeichnis](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#literaturverzeichnis)
+- [Formeln](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#-formeln)
 - [Druck/PDF](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung#-druckpdf)
 
 ---
@@ -57,6 +58,15 @@ Ein Literaturverzeichnis kannst du dir ganz einfach mit Citavi generieren lassen
 
 - [Installiere dir das Citavi Word-Add-In](https://www1.citavi.com/sub/manual6/de/index.html?wai_word_add-in_installing_uninstalling.html)
 - [Erstelle ein Literaturverzeichnis](https://www1.citavi.com/sub/manual6/de/index.html?wai_word_add-in_installing_uninstalling.html)
+
+---
+
+# 🔢 Formeln
+Word besitzt einen Formeleditor, mit dem man live und sehr schnell Formeln mithilfe der gewohnten LaTeX-Syntax bearbeiten kann. Shortcut: `Alt + =` (auf deutschen Tastaturen: `Alt + Shift + 0`). Um Elemente zu gruppieren, werden statt geschweiften Klammern runde Klammern verwendet.
+![Word Formeln](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/equations.gif)
+
+Formeln können unter dem `=` ausgerichtet werden, in dem man die gewünschten Zeilen markiert und `Align at =` auwählt.
+![Unter dem = ausrichten](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/equations-align.gif)
 
 ---
 
