@@ -1,3 +1,6 @@
+| :point_up:    | Diese Sektion solltest du normalerweise sehr selten benötigen. Sie enthält fortgeschrittenere Hinweise dazu, wie du die Word-Vorlage weiter auf deine Bedürfnisse anpassen kannst. |
+|---------------|:------------------------|
+
 ## Formatvorlagen bearbeiten
 Die Formatvorlagen kannst du mit ein bisschen Geduld einfach auf deine eigenen Wünsche anpassen. Drücke dazu im Dokument `Ctrl + Shift + S` und wähle den Button aus, der zwei verschieden formatierte A's zeigt:
 
