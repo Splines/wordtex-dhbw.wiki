@@ -1,3 +1,14 @@
+## Formatvorlagen bearbeiten
+Die Formatvorlagen kannst du mit ein bisschen Geduld einfach auf deine eigenen Wünsche anpassen. Drücke dazu im Dokument `Ctrl + Shift + S` und wähle den Button aus, der zwei verschieden formatierte A's zeigt:
+
+![Apply Styles - Formatvorlagen bearbeiten](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/apply-styles-edit.jpg)
+
+Im neuen Fenster "Styles" siehst du nun alle Formatvorlagen als Liste. Mache einen Rechtsklick auf den Style, den du bearbeiten willst, und klicke auf `Modify`. Nun öffnet sich das eigentliche Fenster für die Beabreitung von Formatvorlagen ("Modify Style"). Unten links erreichst du alle Formatierungseinstellungen über den Button `Format`:
+
+![Modify Styles - Format](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/modify-style-format.jpg)
+
+An dieser Stelle kannst du dich nach Belieben austoben und findest genug Infos zu den Einstellungsmöglichkeiten nach einer [Ecosia-Suche](https://ecosia.org).
+
 ## Überschriften als Frames
 ![Überschriften als Frames](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/images/headings-frames.jpg)
 
