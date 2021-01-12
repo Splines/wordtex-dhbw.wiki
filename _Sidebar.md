@@ -6,7 +6,7 @@
 
 ### Verwendung
 - [Verwendung](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/verwendung)
-- [Verwendung (fortgeschritten)](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Verwendung-(fortgeschritten))
+- [Customizing](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Customizing)
 
 ### Sonstiges
 - [Limitierungen](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/limitierungen)
