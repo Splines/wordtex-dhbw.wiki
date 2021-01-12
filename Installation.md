@@ -16,6 +16,8 @@ _Voraussetzung: Microsoft Word installiert (sollte ab Word 2010 gut funktioniere
 
 6. ⚠ Lese dir unbedingt den [Guide zur Verwendung des Templates](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/verwendung) durch.
 
+Falls es im Laufe deiner Arbeit eine neue Version des WordTeX-DHBW-Templates geben sollte, kannst du ganz einfach mithilfe [dieses Guides](https://github.com/Ordinateur-Hack/wordtex-dhbw/wiki/Versionsupgrade) upgraden.
+
 # Sprache in Office
 Lege die Sprache in Word auf Englisch fest. Zum einen findest du so schneller Shortcuts im Internet. Zum anderen verwendet die Vorlage englische Ausdrücke für die Formatvorlagen, die in der deutschen Version zu Fehlern führen würden. Ganz nebenbei kann man so auch sein Englisch auffrischen.
 
